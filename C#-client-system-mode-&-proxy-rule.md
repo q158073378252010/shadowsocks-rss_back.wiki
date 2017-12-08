@@ -1,6 +1,6 @@
 # 区别如图
 
-![](https://raw.githubusercontent.com/q158073378252010/shadowsocks-rss_back/blob/master/img/930b8240-de5a-11e6-9819-7cbccbd1be34.png)
+![](https://raw.githubusercontent.com/q158073378252010/shadowsocks-rss_back/master/img/930b8240-de5a-11e6-9819-7cbccbd1be34.png)
 
 
 简单的来说，“系统代理模式”只是一个附属工具，用于修改系统代理设置，其设置和SSR本身没有任何关系
